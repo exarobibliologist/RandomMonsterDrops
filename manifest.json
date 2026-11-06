@@ -1,0 +1,10 @@
+{
+  "Name": "Random Monster Drops",
+  "Author": "exarobibliologist",
+  "Version": "1.0.0",
+  "Description": "Every slain monster drops its normal loot plus one completely random item from the entire vanilla and modded catalog.",
+  "UniqueID": "exarobibliologist.RandomMonsterDrops",
+  "EntryDll": "RandomMonsterDrops.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
